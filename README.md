@@ -13,12 +13,11 @@ Primordial Tides is a game about emergence, natural selection, and biological co
 
 ## Development status
 
-Version 1.0 is in pre-release qualification for Android. Release timing is subject to testing and distribution readiness.
-
-This repository is the public project and documentation hub, not the game's source-code repository. Game builds and source code are not distributed here.
+RC.16A is the protected production candidate. Its browser and Android acceptance checks passed. Android packaging and legal qualification are still in progress; no public release or tester distribution has been announced.
 
 ## Documentation
 
+- [Privacy policy](https://primordial-tides-privacy-policy.sillycornbread5.chatgpt.site)
 - [Development philosophy](docs/EVOLUTION.md)
 - [Getting started](docs/PLAYER-GUIDE.md)
 - [Public roadmap](ROADMAP.md)
@@ -26,4 +25,4 @@ This repository is the public project and documentation hub, not the game's sour
 
 Use [GitHub Issues](https://github.com/Ehawk82/Primordial-Tides/issues) to report bugs or suggest improvements. Please avoid posting personal information or private save data.
 
-Project licensing and distribution terms will be announced separately.
+This is the public documentation hub. Game source, builds, signing material and internal release records are held separately. Project licensing and distribution terms will be announced separately.
