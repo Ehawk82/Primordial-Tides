@@ -2,13 +2,7 @@
 
 ## Before version 1.0
 
-- Continue performance and device endurance qualification.
-- Verify simulation integrity and saved-world behavior.
-- Verify the tutorial, campaign and rewards.
-- Review usability, accessibility and scientific explanations.
-- Verify the public build and Android packaging.
-- Complete final regression and robustness testing.
-- Prepare store materials and release approval.
+The current production candidate is frozen for publication preparation. Remaining work includes rights and store compliance, developer account setup, formal privacy and content declarations, Google Play installation verification, closed testing and feedback review. Performance, usability, accessibility and robustness remain subject to evidence and release qualification. Only demonstrated release-blocking issues may require further changes. Public release depends on completion of applicable requirements and approval.
 
 ## After version 1.0
 

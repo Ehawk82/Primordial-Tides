@@ -13,16 +13,20 @@ Primordial Tides is a game about emergence, natural selection, and biological co
 
 ## Development status
 
-RC.16A is the protected production candidate. Its browser and Android acceptance checks passed. Android packaging and legal qualification are still in progress; no public release or tester distribution has been announced.
+RC.17 is the current protected production candidate. Targeted browser and Android acceptance checks have passed, and a signed Android bundle has been prepared and locally verified. Store acceptance, remaining rights and compliance checks, and closed testing are still pending. No public release or tester distribution has been announced. The planned release is a paid Android game without ads or in-app purchases.
 
 ## Documentation
 
-- [Privacy policy](https://primordial-tides-privacy-policy.sillycornbread5.chatgpt.site)
+- [Privacy policy (published site)](https://primordial-tides-privacy-policy.sillycornbread5.chatgpt.site)
+- [Privacy policy (repository copy)](PRIVACY.md)
+- [Game usage and intellectual property](TERMS.md)
+- [Third-party software notices](THIRD-PARTY-NOTICES.txt)
+- [Support and consumer information](SUPPORT.md)
 - [Development philosophy](docs/EVOLUTION.md)
 - [Getting started](docs/PLAYER-GUIDE.md)
 - [Public roadmap](ROADMAP.md)
 - [Development updates](CHANGELOG.md)
 
-Use [GitHub Issues](https://github.com/Ehawk82/Primordial-Tides/issues) to report bugs or suggest improvements. Please avoid posting personal information or private save data.
+Use [GitHub Issues](https://github.com/Ehawk82/Primordial-Tides/issues) to report bugs or suggest improvements, or see [Support](SUPPORT.md) for private contact. Please avoid posting personal information or private save data. Primordial Tides is a simplified simulation inspired by biology, not a scientifically validated research instrument.
 
-This is the public documentation hub. Game source, builds, signing material and internal release records are held separately. Project licensing and distribution terms will be announced separately.
+This is the public documentation hub. Game source, builds, signing material and internal release records are held separately. Public documentation does not grant a license to the game source or assets. See [game usage and intellectual property](TERMS.md) for the planned distribution policy.
