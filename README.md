@@ -1,5 +1,7 @@
 # Primordial Tides
 
+<img src="assets/primordial-tides-icon.png" alt="Primordial Tides — two connected microbial cells" width="192" height="192">
+
 **An evolution sandbox**
 
 Primordial Tides is a game about emergence, natural selection, and biological complexity. Observe populations of microscopic organisms as they reproduce, compete, adapt and interact with changing environments.
