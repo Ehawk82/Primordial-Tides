@@ -1,6 +1,12 @@
 # Development updates
 
-## Pre-release — December 9, 2026
+## Pre-release candidate — December 11, 2026
+
+- RC.18B Android acceptance was reported by the developer after preliminary checks. Its first-start window leaves Germ News and telemetry hidden; the optional compact readout is one line and horizontally swipeable. Audio preference persistence is included in the candidate, though the device acceptance report did not itemize each force-stop and volume case.
+- Signed AAB: package `com.primordialtides.game`, versionName `1.0.0`, versionCode `20`, SHA-256 `c55e746f5cdc1f518db8437872239236863ab6cf888023ad51895b4cbf3040a6`. Play-installed acceptance and external release gates remain open.
+- RC.17/C04 remain protected historical rollback artifacts. Store screenshots and icon are undergoing representativeness review before upload.
+
+## Historical pre-release — December 9, 2026
 
 - RC.17 supersedes RC.16A as the protected production candidate after targeted onboarding, usability, robustness and functional acceptance checks.
 - A signed Android production bundle has been prepared and locally verified; packaged third-party notices and their in-app viewer have been updated.
