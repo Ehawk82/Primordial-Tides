@@ -2,7 +2,7 @@
 
 # Specimen Vault
 
-**Start here** · [Try a specimen](#spore-bank) · [Play a challenge](#evolutionary-challenges) · [Compare an observation](#community-discoveries)
+**Start here** · [The Fall of the Wanderers](#the-fall-of-the-wanderers) · [Try a specimen](#spore-bank) · [Play a challenge](#evolutionary-challenges) · [Compare an observation](#community-discoveries)
 
 Looking for a save or a shortcut? Check the [World Archive](#world-archive) and [Approved Exploits](#approved-exploits).
 
@@ -40,6 +40,63 @@ A code preserves a partial genetic template. It cannot restore the original arra
 </details>
 
 **Status** · Recorded by the player. Origin unknown. Both codes passed isolated RC.18B direct-spawn checks under the conditions above. Android verification is pending. [See the field note](#community-discoveries).
+
+### The Fall of the Wanderers
+
+*Field notes from Ehawk · RC.18B*
+
+Two pools shared a narrow passage. On the left, yellow worms crowded together in the daylight. Across the gap grew a green culture. When the first green cells came through, the worms fed. By the next daylight, green cells were growing deep inside the yellow colony.
+
+**Try the encounter** · Save your current world first. In a separate, paused Kaiju Trench world with Exotic Edges, start with the SP-0001 tail. Give the worms time to establish themselves. Introduce the green culture on the opposite side of a narrow passage. Compare the boundary at successive dawns. Which population crosses first? Can both hold territory?
+
+This is a reconstruction prompt. The codes preserve partial templates. They cannot restore the original map, population history or exact outcome.
+
+**Reading the collection** · Ehawk supplied the seven field codes, including both SP-0001 templates above. The two runs are separate. In isolated RC.18B checks all seven validated, spawned and re-exported exactly before time advanced in Kaiju Trench with Exotic Edges. Only A and C also spawned in the default setup. Android verification is pending. Use the direct-spawn steps above.
+
+#### SP-0002 · First Swimmer
+
+**First run · Edited founder · Kaiju** · Ehawk sampled the first free swimmer beside the three-cell worm. Its code matches the predicted offspring of the edited front/middle template under low stress. Parentage remains inferred.
+
+```text
+SPORE1:dSoddc54053o8I11OX10DCLYGJaLYMu
+```
+
+#### SP-0003 · Green Arrival A
+
+**Tail-spore run · Introduced · Omnivore** · A photosynthetic member of the introduced culture.
+
+```text
+SPORE1:5wkAS14001Ki9IE00RJ0002wGJaFE0F
+```
+
+#### SP-0004 · Wanderer B
+
+**Tail-spore run · Resident · Kaiju** · Sampled while the populations shared the habitat. Ehawk attributes the yellow population to the edited tail founder. Individual descent was not tracked.
+
+```text
+SPORE1:YCk4gC54053o9C60IX10002wFdBLYt6
+```
+
+#### SP-0005 · Green Arrival C
+
+**Tail-spore run · Introduced · Autotroph** · The second introduced sample. Compare its spread with A in separate runs from the same starting save.
+
+```text
+SPORE1:85hHT50000GW7w700T80002sGJaIrpY
+```
+
+<details>
+<summary>Reveal the ending and SP-0006 · The Last Wanderer</summary>
+
+Green cells filled the old feeding grounds. Ehawk caught one last yellow Wanderer before reporting the local population gone. Its export carried both the cyst and cryptobiosis flags. The code preserves that moment without telling us what killed the colony.
+
+**Tail-spore run · Last reported survivor · Kaiju** · Can you give this template a different ending?
+
+```text
+SPORE1:ajh6c7540dA09900WX10000YGJaLYkW
+```
+
+</details>
 
 ## World Archive
 
