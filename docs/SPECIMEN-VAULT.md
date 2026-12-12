@@ -31,15 +31,15 @@ SPORE1:dSoddc540DaK8I11ZX10002qGJaLYUJ
 <details>
 <summary>How to try the codes</summary>
 
-1. Pause a fresh sandbox. Copy one complete line, including the SPORE1 prefix.
-2. Open CRISPR and paste the code into the spore code field. Check that the game accepts it before placing a specimen.
-3. Repeat with the other code under similar conditions. Compare the first cells before advancing time.
+1. Save your current world. To spawn either Kaiju template directly, use a separate paused world with **Biome 5 — Kaiju Trench** unlocked and **Exotic Edges** active. A code can validate in the default sandbox even when placement is blocked.
+2. Open CRISPR, paste one complete line including the SPORE1 prefix, choose **Validate Code**, then **Spawn Edited Cell**.
+3. Before advancing time, choose **Load Selected Cell** and compare its code with the original. Repeat separately for the other template.
 
 A code preserves a partial genetic template. It cannot restore the original arrangement, history or surroundings.
 
 </details>
 
-**Status** · Recorded by the player. Origin unknown. Import compatibility unconfirmed. [See the field note](#community-discoveries).
+**Status** · Recorded by the player. Origin unknown. Both codes passed isolated RC.18B direct-spawn checks under the conditions above. Android verification is pending. [See the field note](#community-discoveries).
 
 ## World Archive
 
