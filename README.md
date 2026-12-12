@@ -6,6 +6,10 @@
 
 Primordial Tides is a game about emergence, natural selection, and biological complexity. Observe populations of microscopic organisms as they reproduce, compete, adapt and interact with changing environments.
 
+## [Specimen Vault](docs/SPECIMEN-VAULT.md)
+
+Copy [spore codes](docs/SPECIMEN-VAULT.md#spore-bank), try [six sandbox challenges](docs/SPECIMEN-VAULT.md#evolutionary-challenges) and explore community discoveries. World downloads and gameplay exploits are listed once reviewed.
+
 ## Explore
 
 - Observe living ecosystems and the consequences of environmental change.
