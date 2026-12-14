@@ -19,7 +19,7 @@ Copy [spore codes](docs/SPECIMEN-VAULT.md#spore-bank), try [six sandbox challeng
 
 ## Development status
 
-RC.18B is the current accepted Android release candidate (versionName 1.0.0, versionCode 20). Jay reported Android acceptance after preliminary checks; the exact cases and a Play-installed copy remain to be recorded. The signed AAB SHA-256 is `c55e746f5cdc1f518db8437872239236863ab6cf888023ad51895b4cbf3040a6`. RC.17 and its C04 signed bundle are protected historical rollback artifacts. The RC.18B project and bundle have been locally compared and hashed. Store acceptance, remaining rights and compliance checks, and closed testing are still pending. No public release or tester distribution has been announced. The planned release is a paid Android game without ads or in-app purchases.
+Primordial Tides RC.19 (Android 1.0.0, version code 21) passed internal qualification on December 14, 2026. Google Play installation and closed testing remain pending. RC.18B (code 20) is retained for rollback. The planned game is a paid Android release without ads or in-app purchases.
 
 ## Documentation
 
