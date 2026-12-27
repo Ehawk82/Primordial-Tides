@@ -1,12 +1,38 @@
-# Game usage and intellectual property
+# Terms of Use
 
-Pre-release policy — December 9, 2026
+Ehawk Studios · December 26, 2026 · [Read online](https://ehawk-studios-legal.sillycornbread5.chatgpt.site/#terms)
 
-Primordial Tides is developed by Jason Graziano. The planned commercial release is a paid game distributed through Google Play. This repository provides public documentation, not a download or a grant of access to the game.
+These terms are between you and Ehawk Studios. They cover Primordial Tides and other Ehawk Studios games you obtain through [Google Play](https://play.google.com/about/play-terms/). Google Play’s terms also apply. If these terms conflict with Google Play’s Developer Distribution Agreement, that agreement takes priority.
 
-## Planned end-user license
+## Your right to play
 
-When lawfully acquired through an authorized distribution channel, the game is intended to be licensed for personal use, subject to applicable store terms, final terms provided at distribution, and applicable law. No permission to redistribute the game, its source code or proprietary assets, or to sell copies is granted by this repository. This does not restrict rights granted by applicable law or by the licenses of third-party components.
+You receive a worldwide, nonexclusive license to play the game for personal use. The license has no fixed end date. You keep the reinstall and family sharing rights that Google Play provides. A refund ends access to the refunded game.
+
+You may explore, experiment and use the tools built into the game. You may not sell or distribute copies of the game, bypass purchase controls or present your work as an official Ehawk Studios release.
+
+## What you can share
+
+You may share your own spore codes, screenshots and silent gameplay clips for noncommercial purposes. For example, you can post a favorite lineage and its spore code so another player can try it in their world.
+
+This permission covers only material we can license. It excludes the soundtrack, extracted game assets and source code. Separate licenses still apply to the components they cover.
+
+## Offline play and saved worlds
+
+Our games work offline without a game account. We don’t track players or include ads, subscriptions or microtransactions. Updates preserve these commitments under our Consumer Privacy Guarantee.
+
+Saves stay on your device. Export a copy before clearing app data or changing devices. We may be unable to recover lost saves. If you use cloud storage or email support, that service’s privacy terms apply to what you send.
+
+## Help and refunds
+
+Open the game’s Google Play listing and tap **App support** to email us. Under our Customer Support Policy, we aim to reply within three business days.
+
+Within 48 hours of purchase, [request a refund through Google Play](https://support.google.com/googleplay/answer/15574897?hl=en). After that, or if Google directs you to us, contact us under our Refund Policy.
+
+**These terms preserve all rights and remedies available under applicable law.**
+
+## Primordial Tides documentation
+
+Primordial Tides is developed by Jason Graziano. This repository provides public documentation only.
 
 ## Intellectual property and third-party rights
 
@@ -16,8 +42,4 @@ The game source is not being released under an open-source license at this time.
 
 The game is an evolution sandbox inspired by biological concepts, not a scientifically validated research instrument. Player-directed genetic manipulation is distinct from natural evolution. Gameplay outcomes vary with conditions and player actions. Tutorials and campaign progression can unlock tools and biomes. No particular scientific outcome or performance level is guaranteed.
 
-## Purchases and consumer rights
-
-The game is not yet available for public purchase. Actual purchase, installation and refund arrangements will be governed by applicable Google Play terms, the terms supplied at distribution and applicable law. Nothing in this policy excludes or limits non-waivable consumer rights. See [Support](SUPPORT.md) and [Privacy](PRIVACY.md).
-
-Remaining rights, store qualification and testing requirements must be satisfied before authorized distribution. This pre-release statement is not a release announcement or a final store agreement.
+[Refund Policy](REFUNDS.md) · [Customer Support](SUPPORT.md) · [Privacy Policy](PRIVACY.md)

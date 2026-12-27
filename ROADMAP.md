@@ -2,7 +2,7 @@
 
 ## Before version 1.0
 
-The current production candidate is frozen for publication preparation. Remaining work includes rights and store compliance, developer account setup, formal privacy and content declarations, Google Play installation verification, closed testing and feedback review. Performance, usability, accessibility and robustness remain subject to evidence and release qualification. Only demonstrated release-blocking issues may require further changes. Public release depends on completion of applicable requirements and approval.
+Google Play closed testing is underway. We are reviewing feedback on the tutorial, tool clarity, save protection and screen layout. Remaining work includes completing testing, reviewing rights and store requirements, and obtaining production access. Performance, usability, accessibility and robustness remain subject to evidence and release qualification. Only demonstrated release-blocking issues may require further changes. Public release depends on completion of applicable requirements and approval.
 
 ## After version 1.0
 

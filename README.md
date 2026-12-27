@@ -19,15 +19,21 @@ Copy [spore codes](docs/SPECIMEN-VAULT.md#spore-bank), try [six sandbox challeng
 
 ## Development status
 
-Primordial Tides RC.19 (Android 1.0.0, version code 21) passed internal qualification on December 14, 2026. Google Play installation and closed testing remain pending. RC.18B (code 20) is retained for rollback. The planned game is a paid Android release without ads or in-app purchases.
+Primordial Tides is in Google Play closed testing on Android (RC.19, version code 21). The planned release is a one-time purchase without ads or in-app purchases. Public release remains pending.
+
+## Player policies
+
+[Player policies](https://ehawk-studios-legal.sillycornbread5.chatgpt.site/) · [Full privacy policy](https://primordial-tides-privacy-policy.sillycornbread5.chatgpt.site/)
+
+- [Consumer Privacy Guarantee](PRIVACY-GUARANTEE.md)
+- [Refund Policy](REFUNDS.md)
+- [Customer Support Policy](SUPPORT.md)
+- [Terms of Use](TERMS.md)
 
 ## Documentation
 
-- [Privacy policy (published site)](https://primordial-tides-privacy-policy.sillycornbread5.chatgpt.site)
 - [Privacy policy (repository copy)](PRIVACY.md)
-- [Game usage and intellectual property](TERMS.md)
 - [Third-party software notices](THIRD-PARTY-NOTICES.txt)
-- [Support and consumer information](SUPPORT.md)
 - [Development philosophy](docs/EVOLUTION.md)
 - [Getting started](docs/PLAYER-GUIDE.md)
 - [Public roadmap](ROADMAP.md)
@@ -35,4 +41,4 @@ Primordial Tides RC.19 (Android 1.0.0, version code 21) passed internal qualific
 
 Use [GitHub Issues](https://github.com/Ehawk82/Primordial-Tides/issues) to report bugs or suggest improvements, or see [Support](SUPPORT.md) for private contact. Please avoid posting personal information or private save data. Primordial Tides is a simplified simulation inspired by biology, not a scientifically validated research instrument.
 
-This is the public documentation hub. Game source, builds, signing material and internal release records are held separately. Public documentation does not grant a license to the game source or assets. See [game usage and intellectual property](TERMS.md) for the planned distribution policy.
+This is the public documentation hub. Game source, builds, signing material and internal release records are held separately. Public documentation does not grant a license to the game source or assets. See [game usage and intellectual property](TERMS.md) for usage rights.

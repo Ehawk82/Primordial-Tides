@@ -1,6 +1,11 @@
 # Development updates
 
-## Pre-release candidate — December 11, 2026
+## Closed testing — December 26, 2026
+
+- RC.19 (Android 1.0.0, version code 21) is in closed testing. Public release remains pending.
+- [Player policies](https://ehawk-studios-legal.sillycornbread5.chatgpt.site/) now include the privacy guarantee, refund policy, customer support policy and terms of use. The [full privacy policy](https://primordial-tides-privacy-policy.sillycornbread5.chatgpt.site/) remains available at its original address.
+
+## Historical pre-release candidate — December 11, 2026
 
 - RC.18B Android acceptance was reported by the developer after preliminary checks. Its first-start window leaves Germ News and telemetry hidden; the optional compact readout is one line and horizontally swipeable. Audio preference persistence is included in the candidate, though the device acceptance report did not itemize each force-stop and volume case.
 - Signed AAB: package `com.primordialtides.game`, versionName `1.0.0`, versionCode `20`, SHA-256 `c55e746f5cdc1f518db8437872239236863ab6cf888023ad51895b4cbf3040a6`. Play-installed acceptance and external release gates remain open.
