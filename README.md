@@ -19,7 +19,7 @@ Copy [spore codes](docs/SPECIMEN-VAULT.md#spore-bank), try [six sandbox challeng
 
 ## Development status
 
-Primordial Tides is in Google Play closed testing on Android (RC.19, version code 21). The planned release is a one-time purchase without ads or in-app purchases. Public release remains pending.
+RC.20 (Android version code 22) entered closed testing on Google Play on December 28, 2026. The planned release is a one-time purchase without ads or in-app purchases. Public release remains pending.
 
 ## Player policies
 
