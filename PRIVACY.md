@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Primordial Tides · Effective December 8, 2026
+Primordial Tides · Effective December 29, 2026
 
 Primordial Tides is an evolution sandbox game developed by Jason Graziano. For privacy questions, contact mrehawk82@gmail.com.
 
@@ -12,13 +12,13 @@ You can choose to import world files or spore codes. You can also choose to expo
 
 ## Information sent by the game
 
-The Android wrapper serves the game from local app assets and declares no Internet permission. The game has no advertising or analytics SDK in the inspected package. It does not send your saves, campaign progress, spore codes, or settings to the developer. If a future version changes these practices, this policy and the Google Play Data safety information will be updated.
+The Android wrapper serves the game from local app assets and declares no Internet permission. The game has no advertising or analytics SDK in the inspected package. It does not send your saves, campaign progress, spore codes, or settings to the developer. Future updates will preserve the protections established by the Ehawk Studios Consumer Privacy Guarantee. Any changes to data handling consistent with those protections will be reflected in this policy and the Google Play Data safety information.
 
 Google Play processes purchases, downloads, and updates under Google's own privacy terms. If you deliberately save or share an export through another app or cloud provider, that service handles the copy you send it.
 
 ## Emails and support
 
-If you email the developer, your email address, message, and any files you choose to attach are used to respond and investigate your request. The email service provider is Google. Support correspondence is retained for up to 12 months after the last exchange, unless an active issue or legal obligation requires longer. You may ask for earlier deletion by emailing the address above; requests will be honored unless retention is legally required.
+If you email the developer, your email address, message, and any files you choose to attach are used to respond and investigate your request. The developer uses Gmail with two-factor authentication to handle support messages and attachments. Please remove unnecessary personal information from screenshots and diagnostic files before sending them. We will never ask for passwords, verification codes or full payment card details. Support correspondence is retained for up to 12 months after the last exchange, unless an active issue or legal obligation requires longer. You may ask for earlier deletion by emailing the address above; requests will be honored unless retention is legally required.
 
 ## Deletion
 
