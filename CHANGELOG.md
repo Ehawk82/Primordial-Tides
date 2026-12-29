@@ -1,5 +1,10 @@
 # Development updates
 
+## Closed testing — December 28, 2026
+
+- RC.20 (Android version code 22) replaced RC.19 (version code 21) on the Google Play closed testing track. Public release remains pending.
+- We asked testers to update without uninstalling, check their saved worlds, collected genomes, campaign progress and unlocked tools, and revisit earlier reports about the tutorial and controls.
+
 ## Closed testing — December 26, 2026
 
 - RC.19 (Android 1.0.0, version code 21) is in closed testing. Public release remains pending.
