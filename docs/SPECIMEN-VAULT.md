@@ -118,6 +118,8 @@ Six self-guided sandbox challenges. Use simulation time for timing. Pause to ins
 ### CH-0002 · Natural Selection
 **Beginner** · Set up a habitat and record the starting population. Once you start time, use only the camera, inspection and time controls. Finish at the next dawn with more cells than you started with.
 
+**Observation challenge** · Choose a visible trait before starting. Compare the fraction of cells showing it at both dawns. Population growth alone cannot establish adaptation. What else could explain a change in the trait’s frequency?
+
 ### CH-0003 · The Last Survivor
 **Intermediate** · Begin when a declining population falls to ten cells or fewer. Help it recover to 50 using habitat tools alone. No spawning or genetic edits.
 
@@ -129,10 +131,12 @@ Pause and look at where the survivors are clustered. Try changing one thing near
 </details>
 
 ### CH-0004 · David and Goliath
-**Advanced** · Introduce one Kaiju to an established world. Leave the habitat untouched. Win if the Kaiju disappears and the resident population survives through the following dawn.
+**Advanced** · Use an established world in **Biome 5 — Kaiju Trench** with **Exotic Edges** active. Pause, then introduce one Kaiju using the [Spore Bank placement instructions](#spore-bank). Resume time. Leave the habitat untouched. Win if the Kaiju disappears and the resident population survives through the following dawn.
 
 ### CH-0005 · The Great Filter
-**Expert** · Run a saved world until the next dawn and record the population. Reload the starting save, add one rock barrier across the busiest region and let time run to the same dawn. Aim to retain at least half the first run’s population, with survivors on both sides. No further intervention.
+**Expert** · **Destructive experiment.** Rock can kill cells immediately and split their habitat. Pause, choose **World Library → Save as New World** and wait for confirmation. Keep that starting copy untouched.
+
+Run until the next dawn and record the population. Reload the starting save, add one rock barrier across the busiest region and let time run to the same dawn. Aim to retain at least half the first run’s population, with survivors on both sides. No further intervention. Record any deaths at placement separately from later changes on each side.
 
 ### CH-0006 · Architect of Life
 **Expert** · Sketch a shape with habitat tools. Let living cells trace it. Capture the same recognizable shape at two consecutive dawns without intervening between them.
@@ -154,7 +158,7 @@ The two code strings differ in six places. Matching strings tell us that the exp
 
 ### Share a discovery
 
-Please submit only material you created or have permission to share. If you want your discovery featured, tell us how to credit you and explicitly confirm that Ehawk Studios may reproduce and display it in the public Specimen Vault on a nonexclusive basis. You retain your existing rights. Leave private saves and personal information out of public issues.
+Please submit only material you created or have permission to share. If you want your discovery featured, tell us how to credit you and explicitly confirm that Ehawk Studios may reproduce and display it in the public Specimen Vault on a nonexclusive basis. You retain your existing rights.
 
 [Suggest a discovery on GitHub](https://github.com/Ehawk82/Primordial-Tides/issues/new) with the game version, what you saw and whether it happened again. GitHub issues are public. Leave out private saves, personal details and security reports. [Contact support privately](../SUPPORT.md) for sensitive matters. Submissions are reviewed before inclusion.
 
