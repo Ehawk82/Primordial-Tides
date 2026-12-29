@@ -1,6 +1,6 @@
 # Terms of Use
 
-Ehawk Studios · December 26, 2026 · [Read online](https://ehawk-studios-legal.sillycornbread5.chatgpt.site/#terms)
+Ehawk Studios · December 29, 2026 · [Read online](https://ehawk-studios-legal.sillycornbread5.chatgpt.site/#terms)
 
 These terms are between you and Ehawk Studios. They cover Primordial Tides and other Ehawk Studios games you obtain through [Google Play](https://play.google.com/about/play-terms/). Google Play’s terms also apply. If these terms conflict with Google Play’s Developer Distribution Agreement, that agreement takes priority.
 
@@ -24,7 +24,7 @@ Saves stay on your device. Export a copy before clearing app data or changing de
 
 ## Help and refunds
 
-Open the game’s Google Play listing and tap **App support** to email us. Under our Customer Support Policy, we aim to reply within three business days.
+Open the game’s Google Play listing and tap **App support** to email us. Under our Customer Support Policy, we will reply within three business days.
 
 Within 48 hours of purchase, [request a refund through Google Play](https://support.google.com/googleplay/answer/15574897?hl=en). After that, or if Google directs you to us, contact us under our Refund Policy.
 

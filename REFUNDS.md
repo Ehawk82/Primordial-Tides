@@ -1,6 +1,6 @@
 # Refund Policy
 
-Ehawk Studios · December 26, 2026 · [Read online](https://ehawk-studios-legal.sillycornbread5.chatgpt.site/#refunds)
+Ehawk Studios · December 29, 2026 · [Read online](https://ehawk-studios-legal.sillycornbread5.chatgpt.site/#refunds)
 
 This policy covers one-time purchases of Ehawk Studios games on Google Play, including Primordial Tides.
 
@@ -16,11 +16,11 @@ Include the game title, Google Play order ID and a brief description of what hap
 
 We’ll refund any verified duplicate charge in full. We’ll also issue a full refund if we can’t promptly resolve any of these problems — you never received the game, a serious defect prevents play on a supported device, or the game differs materially from its store description.
 
-We review accidental purchases and changes of mind individually. We aim to reply within three business days. A reply may include a question about your order or a suggested fix.
+We review accidental purchases and changes of mind individually. We will reply within three business days. A reply may include a question about your order or a suggested fix.
 
 ## Unrecognized charges
 
-If neither you nor anyone you know made the purchase, [report the charge to Google](https://support.google.com/googleplay/answer/2479637?hl=en) promptly. For an accidental purchase by a friend or family member, use the refund steps above.
+If neither you nor anyone you know made the purchase, [report the charge to Google](https://support.google.com/googleplay/answer/2479637?hl=en) promptly. Google asks you to report unauthorized charges within 120 days of the transaction. For an accidental purchase by a friend or family member, use the refund steps above.
 
 ## After a refund
 

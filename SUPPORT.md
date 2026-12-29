@@ -1,12 +1,12 @@
 # Customer Support Policy
 
-Ehawk Studios · December 26, 2026 · [Read online](https://ehawk-studios-legal.sillycornbread5.chatgpt.site/#support)
+Ehawk Studios · December 29, 2026 · [Read online](https://ehawk-studios-legal.sillycornbread5.chatgpt.site/#support)
 
 For help with Primordial Tides or another Ehawk Studios game, open the game’s Google Play listing, tap **App support** and email us. Put the game title and a short description of the issue in the subject line.
 
 ## What to expect
 
-We aim to **reply within three business days**. We prioritize privacy concerns, possible loss of saved progress and problems that prevent you from playing. Our first reply may suggest a workaround or ask for more details. A fix may take longer.
+We will **reply within three business days**. We will respond within 24 hours if Google marks a support or product concern as urgent. We prioritize privacy concerns, possible loss of saved progress and problems that prevent you from playing. Our first reply may suggest a workaround or ask for more details. A fix may take longer.
 
 **Still stuck?** If our suggestion fails or you haven’t heard back after three business days, reply to the same email thread and ask for a review. Tell us what you tried. We’ll reassess the issue and explain the next step.
 
