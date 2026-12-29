@@ -1,6 +1,6 @@
 PRIMORDIAL TIDES — THIRD-PARTY SOFTWARE
 
-The following inventory is based on the dependency metadata of the previous signed RC.17 Android bundle. These components are identified as Apache License 2.0 library families. Copyright and other rights remain with their respective upstream holders and contributors. The Apache license below applies to the third-party components, not to the Primordial Tides game as a whole.
+The following inventory is based on the dependency metadata of the archived RC.19 Android bundle (Build 21), with the same declared AndroidX WebKit dependency as RC.20. These components are identified as Apache License 2.0 library families. Copyright and other rights remain with their respective upstream holders and contributors. The Apache license below applies to the third-party components, not to the Primordial Tides game as a whole.
 
 AndroidX — The Android Open Source Project and contributors.
 Project: https://android.googlesource.com/platform/frameworks/support/
@@ -9,7 +9,7 @@ Project: https://github.com/JetBrains/kotlin
 JetBrains Annotations — JetBrains s.r.o. and contributors.
 Project: https://github.com/JetBrains/java-annotations
 
-Dependency inventory (previous bundle):
+Dependency inventory (Build 21 reference):
 androidx.webkit:webkit:1.12.1
 androidx.annotation:annotation:1.8.1
 androidx.annotation:annotation-jvm:1.8.1
