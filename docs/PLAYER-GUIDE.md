@@ -1,21 +1,26 @@
 # Getting started
 
-Primordial Tides is an observational and experimental evolution sandbox.
+In Primordial Tides, you decide when to intervene. Try one question first. Where do germs gather after you add nutrients?
 
-1. Begin with a fresh world and inspect its starting organism.
-2. Use the time controls to pause, observe or resume simulation.
-3. Move the camera and select organisms to inspect their traits.
-4. Try small changes to environmental conditions and observe the consequences.
-5. Save interesting worlds in the World Library before major experiments.
-6. Explore the tutorial and campaign to learn more about the tools and rewards.
+## Protect a world you already have
 
-## Experiment ideas
+If you want to keep your current world, open **World Library** and choose **Save as New World**. Wait for the save to succeed before switching worlds. **Save Current World** updates the active named save. Loading another world replaces the running one.
 
-- Compare two independent worlds with similar starting conditions.
-- Create separated habitats using environmental barriers.
-- Observe whether different traits become common in different environments.
-- Compare a population before and after an environmental disturbance.
+## Your first experiment
 
-Destructive tools can cause extinction. Use disposable worlds for experiments you do not want to preserve. A specimen code is a partial genetic template, not a complete world backup.
+1. Choose **New Sandbox** for a fresh world. It starts paused at dawn with one founder, called LUCA in the game.
+2. Tap the **hourglass**, then **Play (1×)**. Watch for a change and tap **Pause**. Swipe the top ribbon if you need to find a control.
+3. Open **Camera & Selection**. Choose **Pan / Zoom** to drag or pinch the view. Switch to **Select Cell** and tap a living germ to inspect it.
+4. In **World Library**, use **Save as New World** to preserve a starting point. Wait for confirmation.
+5. In **World Tools**, choose **Nutrient**. Paint a small patch in an empty area. Resume time and watch what happens near the patch and farther away.
+6. Pause and compare the two areas. To keep this result alongside your starting point, choose **Save as New World** again.
 
-This is a preliminary guide; the in-game guide is the reference for the current build.
+Want a comparison? Load your saved starting point after protecting your result. Let the world run for about as many ticks without adding nutrients. Repeat before drawing conclusions. A cluster alone cannot tell you whether germs moved, reproduced or survived longer there.
+
+## Explore further
+
+- Tap the book for the **Field Guide**. Try the optional tutorial for guided practice or the campaign for challenges and rewards.
+- Compare similar worlds or separate habitats with barriers. Rock and dust can kill germs. Place barriers away from organisms you want to preserve.
+- A spore code carries part of a genetic template. Keep a world save for the ecosystem and export a separate copy before clearing app data.
+
+[Specimen Vault](https://github.com/Ehawk82/Primordial-Tides/blob/main/docs/SPECIMEN-VAULT.md) · [Support](https://github.com/Ehawk82/Primordial-Tides/blob/main/SUPPORT.md)

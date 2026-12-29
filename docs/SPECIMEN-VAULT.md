@@ -154,6 +154,8 @@ The two code strings differ in six places. Matching strings tell us that the exp
 
 ### Share a discovery
 
+Please submit only material you created or have permission to share. If you want your discovery featured, tell us how to credit you and explicitly confirm that Ehawk Studios may reproduce and display it in the public Specimen Vault on a nonexclusive basis. You retain your existing rights. Leave private saves and personal information out of public issues.
+
 [Suggest a discovery on GitHub](https://github.com/Ehawk82/Primordial-Tides/issues/new) with the game version, what you saw and whether it happened again. GitHub issues are public. Leave out private saves, personal details and security reports. [Contact support privately](../SUPPORT.md) for sensitive matters. Submissions are reviewed before inclusion.
 
 [Back to the Vault](#specimen-vault)
