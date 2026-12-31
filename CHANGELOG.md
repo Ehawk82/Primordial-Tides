@@ -7,7 +7,7 @@
 
 ## Closed testing — December 26, 2026
 
-- RC.19 (Android 1.0.0, version code 21) is in closed testing. Public release remains pending.
+- RC.19 (Android 1.0.0, version code 21) was the closed-testing build on December 26. Build 22 superseded it on December 28.
 - [Player policies](https://ehawk-studios-legal.sillycornbread5.chatgpt.site/) now include the privacy guarantee, refund policy, customer support policy and terms of use. The [full privacy policy](https://primordial-tides-privacy-policy.sillycornbread5.chatgpt.site/) remains available at its original address.
 
 ## Historical pre-release candidate — December 11, 2026
