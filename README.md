@@ -19,7 +19,7 @@ Copy [spore codes](docs/SPECIMEN-VAULT.md#spore-bank), try [six sandbox challeng
 
 ## Development status
 
-RC.20 (Android version code 22) entered closed testing on Google Play on December 28, 2026. The planned release is a one-time purchase without ads or in-app purchases. Public release remains pending.
+RC.20 Build 22 (Android version code 22) entered closed testing on Google Play on December 28, 2026. The planned release is a $4.99 one-time purchase without ads or in-app purchases. Public release remains pending.
 
 ## Player policies
 
